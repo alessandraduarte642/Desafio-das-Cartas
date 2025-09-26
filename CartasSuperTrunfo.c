@@ -1,22 +1,27 @@
 #include <stdio.h>
-
+{
 // Desafio Super Trunfo - Países
 // Tema 1 - Cadastro das Cartas
-// Este código inicial serve como base para o desenvolvimento do sistema de cadastro de cartas de cidades.
-// Siga os comentários para implementar cada parte do desafio.
-//Teste larissa
+Char[20]ESTADO: 'A' a 'H'
+Char[20] Código:A01
+Char[20] Nome da Cidade: São Paulo
+int população:12325000
+float Area: 1521.11km2
+float PIB 699.28 Bilhões de reais  
+int Número de Pontos Turistíco 50
 
-int main() {
-    // Sugestão: Defina variáveis separadas para cada atributo da cidade.
-    // Exemplos de atributos: código da cidade, nome, população, área, PIB, número de pontos turísticos.
+
+int main() 
     
+       
     // Cadastro das Cartas:
-    // Sugestão: Utilize a função scanf para capturar as entradas do usuário para cada atributo.
-    // Solicite ao usuário que insira as informações de cada cidade, como o código, nome, população, área, etc.
+Char[20] Estado: B
+Char[20] Código: B02
+Char[20]Nome da Cidade: Rio de Janeiro
+int população:6748000
+float Área: 1200,25km2
+float PIB 3000.50 Bilhões  de reais
+int Número de Pontos  Turísticos 30
     
-    // Exibição dos Dados das Cartas:
-    // Sugestão: Utilize a função printf para exibir as informações das cartas cadastradas de forma clara e organizada.
-    // Exiba os valores inseridos para cada atributo da cidade, um por linha.
-
     return 0;
 }
